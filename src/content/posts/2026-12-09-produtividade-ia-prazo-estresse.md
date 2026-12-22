@@ -8,6 +8,7 @@ categoria: carreira
 resumo: "Uma pesquisa com profissionais de tecnologia mostra que a IA aumentou o estresse e encurtou prazos mais do que deu alívio. O problema raramente é a ferramenta: é o que a empresa faz com o tempo que ela economiza."
 palavra_chave: "produtividade com IA"
 palavras_secundarias: ["IA no trabalho", "estresse no trabalho", "liderança técnica", "prazos de projeto", "burnout em tecnologia"]
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7541227291889139712/"
 ---
 
 Uma pesquisa recente ouviu profissionais de tecnologia sobre o que a IA mudou no trabalho deles. A resposta mais comum não foi "produzo mais". Foi "estou mais estressado".
